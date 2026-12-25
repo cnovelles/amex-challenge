@@ -50,7 +50,7 @@
     "typescript-eslint": "^8.72.2"
   },
   "dependencies": {
-    "fastify": "^5.12.8",
+    "fastify": "^5.12.10",
     "msw": "^2.3.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
